@@ -1,3 +1,9 @@
+# Playwright Learning Practice
+Author: MD Alim — QA Automation Engineer
+LinkedIn: https://www.linkedin.com/in/md-alim/
+Status: Prior Playwright practice from the LinkedIn Learning course below, kept as a learning reference. My active portfolio is https://github.com/mahmud-27/playwright-qa-automation
+---
+
 # Learning Playwright
 
 This is the repository for the LinkedIn Learning course `learning-playwright`. The full course is available from [LinkedIn Learning][lil-course-url].
